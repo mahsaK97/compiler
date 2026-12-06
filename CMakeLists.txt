@@ -7,11 +7,11 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(compiler_lib
 Src/Lexer.cpp 
 Src/Parser.cpp
-src/Token.cpp)
+Src/Token.cpp)
 
 
 target_include_directories(compiler_lib PUBLIC Include)
-target_compiler_options(compiler_lib PRIVATE -Wall -Wextra)
+target_compile_options(compiler_lib PRIVATE -Wall -Wextra)
 
 add_executable(compiler Src/main.cpp)
 target_link_libraries(compiler PRIVATE compiler_lib)
