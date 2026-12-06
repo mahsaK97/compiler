@@ -307,7 +307,7 @@ void Lexer::Number()
         }
     }
 
-   AddToken(Token_type::NUMBER);
+   AddToken(Token_type::NUMBER_TYPE);
 
 
 }
